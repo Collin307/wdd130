@@ -1,0 +1,53 @@
+/* Add your CSS here to style the photography portfolio*/
+
+/* Go here to get fonts: https://fonts.google.com/*/
+/* Select a font, and copy it's @import statement. Paste at the top of this file.*/
+
+/* Flexbox cheat sheet: https://flexbox.malven.co/*/
+
+body {
+    margin: 5px;
+}
+
+h1 {
+  font-family: "Rubik Dirt", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  background-color: black;
+  color: white;
+}
+h2 {
+  font-family: "Lavishly Yours", cursive;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+  font-size: 2em;
+}
+nav { 
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    background-color: black;
+    height: 50px;
+}
+
+nav a { 
+    color: white;
+    text-decoration: none; 
+    line-height: 50px;
+    font-family: "Rubik Dirt", system-ui;
+    font-size: 1.5em;
+    text-align: center;
+}
+#img-container {
+    display: flex;
+    flex-direction: column;
+    max-height: 1200px;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+img { 
+    max-width: 15%;
+}

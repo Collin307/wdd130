@@ -1,0 +1,49 @@
+
+h1 {
+    color: blue;
+    margin-bottom: 50px;
+    text-align: center;
+    border-width: 5px;
+    border-style: solid;
+    border-color: yellow;
+    border-radius: 15px;
+    padding: 20px;
+    margin-left: 30%;
+    margin-right: 30%;
+}
+p {
+    color: blue;
+}
+
+/* This is an ID selector */
+#product-description {
+    color: red;
+}
+
+p {
+    color: purple;
+}
+
+/* This is a class selector */
+.author-bio {
+    color: green;
+}
+
+/* Combinator selectors */
+p.author-bio {
+    color: orange;
+    display: inline;
+}
+
+/* Descendancy Selector */
+div p.author-bio {
+    color: yellow;
+    border: solid 5px black;
+
+}
+
+p span { 
+    font-weight: bold;
+    font-size: 32px;
+    color: purple;
+}
