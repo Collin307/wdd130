@@ -6,25 +6,30 @@
     <title>Services</title>
     <link rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
 
     <!-- Heading with contact info and social links -->
     <header>
-        <p1>307-254-8270 / 307-254-4000</p1>
-        <p2>PO Box 658 Cowley, WY 82420</p2>
-        <p3 class="social-icons">
+        <p class="heading-phone">307-254-8270 / 307-254-4000</p>
+        <p class="heading-mailing">PO Box 658 Cowley, WY 82420</p>
+        <p class="social-icons">
             <a href="https://facebook.com" target="_blank" aria-label="Facebook">
                 <i class="fa-brands fa-facebook-f"></i>
             </a>
             <a href="https://instagram.com" target="_blank" aria-label="Instagram">
                 <i class="fa-brands fa-instagram"></i>
             </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+                <i class="fa-brands fa-twitter"></i>
+            </a>
+        </p>
     </header>
 
     <!-- Sub-heading with page links -->
-    <div>
-        <img src="images/logo.png" alt="Squeegee Boys Logo">
+    <div class="sub-heading">
+        <img src="images/logo_transparent.png" alt="Squeegee Boys Logo" class="heading-img">
         <nav class ="navbar">
             <a href="index.html">Home</a>
             <a href="about">About</a>
@@ -63,10 +68,10 @@
 
 
     <footer>
-
-        <!-- About info and social links -->
+    <div class="footer-grid">
+    <!-- About info and social links -->
         <div class="footer-about">
-            <img src="images/logo.png" alt="Squeegee Boys Logo">
+            <img src="images/logo.png" alt="Squeegee Boys Logo" class="footer-logo">
             <p>
                 Squeegee Boys offers top-tier, professional window washing with the personal touch of a locally owned/operated business.
             </p>
@@ -102,6 +107,8 @@
             <p>PO Box 658</p>
             <p>Cowley, WY 82420</p>
          </div>
+    </div>
+    <div class="footer-bottom"></div>
     </footer>
 </body>
 </html>

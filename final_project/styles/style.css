@@ -1,0 +1,401 @@
+/*
+   Primary:   #0592E4
+   Secondary: #042C75
+   Accent 1:  #37ABED
+   Accent 2:  #000000
+
+*/
+
+
+/* Fonts */
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&family=Montserrat:wght@400;500;600;700&family=Lato:wght@400;700&display=swap');
+
+
+/* General rules */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #222222;
+    background-color: white;
+}
+
+h1, h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-style: italic;
+    line-height: 1.1;
+}
+
+h3, h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+p {
+    line-height: 1.8;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+
+/* Header */
+
+header {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    background-color: #042C75;
+    color: white;
+    min-height: 35px;
+    padding: 5px 8%;
+    gap: 20px;
+}
+
+.heading-phone,
+.heading-mailing {
+    font-size: 13px;
+}
+
+.social-icons {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    gap: 18px;
+    justify-self: end;
+}
+
+.social-icons a {
+    color: white;
+}
+
+.social-icons a:hover {
+    color: #37ABED;
+}
+
+
+/* Navigation and sub-header */
+
+.sub-heading {
+    background-color: white;
+    min-height: 80px;
+    padding: 10px 8%;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    font-family: 'Lato', sans-serif;
+}
+
+.heading-img {
+    width: 225px;
+    max-width: 100%;
+    height: auto;
+}
+
+.navbar {
+    display: grid;
+    grid-template-columns: repeat(4, max-content);
+    gap: 55px;
+    justify-self: end;
+    align-items: center;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.navbar a {
+    color: black;
+}
+
+.navbar a:hover {
+    color: #0592E4;
+}
+
+.navbar .contact-box {
+    background-color: #042C75;
+    padding: 14px 24px;
+    color: white;
+}
+
+.navbar .contact-box:hover {
+    background-color: #0592E4;
+    color: white;
+}
+
+
+/* Hero section */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+    min-height: 700px;
+}
+
+.hero-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-content {
+    grid-area: 1 / 1;
+    z-index: 1;
+    background-color: white;
+    padding: 45px;
+    width: 500px;
+    max-width: 84%;
+    margin-left: 16%;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.hero-content h1 {
+    font-size: 58px;
+    color: #042C75;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.hero-content a {
+    display: inline-block;
+    background-color: #0592E4;
+    color: white;
+    padding: 15px 25px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.hero-content a:hover {
+    background-color: #042C75;
+}
+
+
+/* About section */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 110px 8%;
+}
+
+.about-images {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-rows: repeat(10, 45px);
+}
+
+.about-images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-one {
+    grid-column: 1 / 9;
+    grid-row: 1 / 9;
+}
+
+.image-two {
+    grid-column: 4 / 11;
+    grid-row: 5 / 11;
+    border: 7px solid white;
+    z-index: 1;
+}
+
+.about-label {
+    color: #0592E4;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.about-content h2 {
+    font-size: 48px;
+    color: #042C75;
+    margin-bottom: 25px;
+}
+
+.about-content p:not(.about-label) {
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.contact-button {
+    display: inline-block;
+    background-color: #0592E4;
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+    padding: 15px 25px;
+}
+
+.contact-button:hover {
+    background-color: #042C75;
+}
+
+
+/* Reviews code */
+
+.reviews {
+    background-color: #f6f8fa;
+    padding: 90px 8% 110px;
+}
+
+.reviews h2 {
+    text-align: center;
+    color: #042C75;
+    font-size: 48px;
+}
+
+.blue-line {
+    width: 75px;
+    height: 4px;
+    background-color: #0592E4;
+    margin: 20px auto 45px;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.review-card {
+    background-color: white;
+    border: 1px solid #eeeeee;
+    padding: 30px;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.review-card h3 {
+    font-size: 19px;
+    color: #042C75;
+    margin-bottom: 15px;
+}
+
+.review-body p {
+    font-size: 15px;
+    color: #555555;
+    margin-bottom: 20px;
+}
+
+.stars {
+    color: #f5b301;
+    font-size: 23px;
+    letter-spacing: 3px;
+}
+
+
+/*  Footer code  */
+
+footer {
+    background-color: #042C75;
+    color: white;
+    padding: 70px 8% 0;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 50px;
+    align-items: start;
+    max-width: 1300px;
+    margin: 0 auto;
+}
+
+.footer-logo {
+    width: 230px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+.footer-about p {
+    font-size: 14px;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.footer-social-icons {
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
+    gap: 15px;
+}
+
+.footer-social-icons a {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: #0592E4;
+    color: white;
+    font-size: 18px;
+}
+
+.footer-social-icons a:hover {
+    background-color: white;
+    color: #042C75;
+}
+
+.footer-grid h3 {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.footer-grid h4 {
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+
+.footer-links {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.footer-links a {
+    color: white;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.footer-links a:hover {
+    color: #37ABED;
+}
+
+.footer-contact p,
+.footer-location p {
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    margin-top: 50px;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 13px;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript 101</title>
+    
+</head>
+<body>
+    <h1>Javascript 101</h1>
+    <button>Press me!</button>
+
+    <script>
+        // you are in javascript land
+        let name = "Collin Haslem";
+        // print to console
+        console.log(name);
+        // see the page with the document object
+        document.querySelector("h1").style.color = "blue";
+        document.querySelector("button").addEventListener("click", e => {
+            // if the color is blue, change to red
+            // if the color is red, change to blue
+            let currentColor = document.querySelector("h1").style.color;
+            
+            if (currentColor === "blue") {
+                document.querySelector("h1").style.color = "red";
+            } else if(currentColor === "red") {
+                 document.querySelector("h1").style.color = "blue";
+            }
+
+        });
+
+    </script>
+</body>
+</html>

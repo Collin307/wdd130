@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animations</title>
+    <style>
+        /* Animations based on user activity */
+        div {
+            width: 200px;
+            height: 200px;
+            background-color: blue;
+            border-radius: 0;
+            transition: width 5s,
+                        background-color 5s;
+                        border-radius: 5s;
+
+        }
+
+        div:hover {
+            width: 600px;
+            background-color: red;
+            border-radius: 100%;
+        }
+
+        /* Animations that just happen */
+        section {
+            background-color: purple;
+            width: 200px;
+            height: 200px;
+            animation-name: bounceAnimation;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+        }
+
+        @keyframes bounceAnimation {
+            0% {margin-top: 0;}
+            10% {margin-top: 10px;}
+            20% {margin-top: 20px;}
+            25% {margin-top: 30px;}
+            40% {margin-top: 40px;}
+            50% {margin-top: 50px;}
+            60% {margin-top: 40px;}
+            70% {margin-top: 30px;}
+            75% {margin-top: 25px;}
+            80% {margin-top: 20px;}
+            90% {margin-top: 10px;}
+            100% {margin-top: 0;}
+
+        }
+
+    </style>
+</head>
+<body>
+    <div></div>
+    <section></section>
+</body>
+</html>
